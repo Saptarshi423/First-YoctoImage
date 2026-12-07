@@ -45,3 +45,5 @@ A successful `bitbake` build on the Ubuntu x86-64 host only proves that cross-co
 - Boot console notes: `evidence/boot-notes.txt`
 
 [evidence/boot.jpg]
+
+[evidence/boot.jpg]
