@@ -41,6 +41,9 @@ A successful `bitbake` build on the Ubuntu x86-64 host only proves that cross-co
 - Layer listing: `evidence/layers.txt`
 - Source revisions: `config/sources.lock`
 - Build summary: `evidence/build-summary.txt`
+
+
+<img width="1152" height="811" alt="boot" src="https://github.com/user-attachments/assets/e4c00a9e-d5b1-4add-8f39-351133771e53" />
 - Image SHA-256 checksum: `evidence/image.sha256`
 - Boot console notes: `evidence/boot-notes.txt`
 
