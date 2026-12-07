@@ -1,3 +1,4 @@
+
 # First-YoctoImage
 
 First custom Yocto Project Linux image (`core-image-minimal`) built for a **Raspberry Pi 4 (64-bit)** on an **Ubuntu x86-64** host.
@@ -43,6 +44,8 @@ A successful `bitbake` build on the Ubuntu x86-64 host only proves that cross-co
 - Build summary: `evidence/build-summary.txt`
 - Image SHA-256 checksum: `evidence/image.sha256`
 - Boot console notes: `evidence/boot-notes.txt`
+
+<img width="1152" height="811" alt="boot" src="https://github.com/user-attachments/assets/e4c00a9e-d5b1-4add-8f39-351133771e53" />
 
 [evidence/boot.jpg]
 
