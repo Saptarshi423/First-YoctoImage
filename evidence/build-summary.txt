@@ -1,0 +1,27 @@
+Build Configuration:
+BB_VERSION           = "2.8.1"
+BUILD_SYS            = "x86_64-linux"
+NATIVELSBSTRING      = "universal"
+TARGET_SYS           = "aarch64-poky-linux"
+MACHINE              = "raspberrypi4-64"
+DISTRO               = "poky"
+DISTRO_VERSION       = "5.0.22"
+TUNE_FEATURES        = "aarch64 crc cortexa72"
+TARGET_FPU           = ""
+meta                 
+meta-poky            
+meta-yocto-bsp       = "scarthgap:0096c7084e2bcfb9f136e827a7fe94920744ac6a"
+meta-raspberrypi     = "scarthgap:018d44467c4f09eb63f8ea5e86e85d755250cf89"
+
+Sstate summary: Wanted 1085 Local 0 Mirrors 0 Missed 1085 Current 718 (0% match, 39% complete)
+---
+NOTE: recipe core-image-minimal-1.0-r0: task do_image_complete: Succeeded
+NOTE: Running task 4018 of 4021 (/home/vboxuser/yocto-rpi/poky/meta/recipes-core/images/core-image-minimal.bb:do_populate_lic_deploy)
+NOTE: recipe core-image-minimal-1.0-r0: task do_populate_lic_deploy: Started
+NOTE: recipe core-image-minimal-1.0-r0: task do_populate_lic_deploy: Succeeded
+NOTE: Running task 4019 of 4021 (/home/vboxuser/yocto-rpi/poky/meta/recipes-core/images/core-image-minimal.bb:do_rm_work)
+NOTE: recipe core-image-minimal-1.0-r0: task do_rm_work: Started
+NOTE: recipe core-image-minimal-1.0-r0: task do_rm_work: Succeeded
+NOTE: Running noexec task 4020 of 4021 (/home/vboxuser/yocto-rpi/poky/meta/recipes-core/images/core-image-minimal.bb:do_rm_work_all)
+NOTE: Running noexec task 4021 of 4021 (/home/vboxuser/yocto-rpi/poky/meta/recipes-core/images/core-image-minimal.bb:do_build)
+NOTE: Tasks Summary: Attempted 4021 tasks of which 2142 didn't need to be rerun and all succeeded.
