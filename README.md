@@ -20,7 +20,8 @@ First custom Yocto Project Linux image (`core-image-minimal`) built for a **Rasp
     git clone -b scarthgap https://git.yoctoproject.org/meta-raspberrypi.git workspace/meta-raspberrypi
     git -C workspace/meta-raspberrypi checkout 018d44467c4f09eb63f8ea5e86e85d755250cf89
     source workspace/poky/oe-init-build-env workspace/build
-    bitbake-layers add-layer ../meta-raspberrypi
+    cd ../..
+    bitbake-layers add-layer workspace/meta-raspberrypi
     cd ../..
     cp config/intro.conf workspace/build/conf/intro.conf
     printf "\nrequire conf/intro.conf\n" >> workspace/build/conf/local.conf
